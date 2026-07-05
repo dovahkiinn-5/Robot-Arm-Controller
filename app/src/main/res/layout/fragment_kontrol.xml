@@ -1,0 +1,278 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/splash_bg_start">
+
+    <!-- Connection banner: tap to (re)connect -->
+    <LinearLayout
+        android:id="@+id/connectionBanner"
+        android:layout_width="wrap_content"
+        android:layout_height="48dp"
+        android:layout_marginTop="64dp"
+        android:background="@drawable/bg_connection_banner"
+        android:clickable="true"
+        android:focusable="true"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="14dp"
+        android:paddingTop="8dp"
+        android:paddingEnd="14dp"
+        android:paddingBottom="8dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:id="@+id/ivStatusDot"
+            android:layout_width="10dp"
+            android:layout_height="10dp"
+            android:contentDescription="@null"
+            android:src="@drawable/ic_status_dot" />
+
+        <TextView
+            android:id="@+id/tvConnectionStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:text="@string/not_connected"
+            android:textColor="@color/text_secondary"
+            android:textSize="12sp" />
+
+    </LinearLayout>
+
+    <!-- Step-size settings button -->
+    <ImageButton
+        android:id="@+id/btnStepSettings"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_marginTop="64dp"
+        android:layout_marginEnd="14dp"
+        android:background="@drawable/bg_round_button"
+        android:contentDescription="@string/content_desc_step_settings"
+        android:padding="8dp"
+        android:src="@drawable/ic_settings"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- ===== Bottom-left: Shoulder & Elbow (up/down) ===== -->
+    <LinearLayout
+        android:id="@+id/clusterLeft"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="20dp"
+        android:layout_marginBottom="20dp"
+        android:gravity="bottom"
+        android:orientation="horizontal"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <!-- Shoulder column -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center_horizontal"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="6dp"
+                android:letterSpacing="0.08"
+                android:text="@string/label_shoulder"
+                android:textColor="@color/text_secondary"
+                android:textSize="10sp" />
+
+            <ImageButton
+                android:id="@+id/btnShoulderUp"
+                android:layout_width="56dp"
+                android:layout_height="56dp"
+                android:background="@drawable/bg_control_button"
+                android:contentDescription="@string/content_desc_shoulder_up"
+                android:padding="14dp"
+                android:src="@drawable/ic_arrow_up" />
+
+            <TextView
+                android:id="@+id/tvShoulderValue"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:layout_marginBottom="6dp"
+                android:background="@drawable/bg_value_pill"
+                android:gravity="center"
+                android:text="90°"
+                android:textColor="@color/text_primary"
+                android:textSize="12sp" />
+
+            <ImageButton
+                android:id="@+id/btnShoulderDown"
+                android:layout_width="56dp"
+                android:layout_height="56dp"
+                android:background="@drawable/bg_control_button"
+                android:contentDescription="@string/content_desc_shoulder_down"
+                android:padding="14dp"
+                android:src="@drawable/ic_arrow_down" />
+        </LinearLayout>
+
+        <!-- Elbow column -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="18dp"
+            android:gravity="center_horizontal"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="6dp"
+                android:letterSpacing="0.08"
+                android:text="@string/label_elbow"
+                android:textColor="@color/text_secondary"
+                android:textSize="10sp" />
+
+            <ImageButton
+                android:id="@+id/btnElbowUp"
+                android:layout_width="56dp"
+                android:layout_height="56dp"
+                android:background="@drawable/bg_control_button"
+                android:contentDescription="@string/content_desc_elbow_up"
+                android:padding="14dp"
+                android:src="@drawable/ic_arrow_up" />
+
+            <TextView
+                android:id="@+id/tvElbowValue"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:layout_marginBottom="6dp"
+                android:background="@drawable/bg_value_pill"
+                android:gravity="center"
+                android:text="90°"
+                android:textColor="@color/text_primary"
+                android:textSize="12sp" />
+
+            <ImageButton
+                android:id="@+id/btnElbowDown"
+                android:layout_width="56dp"
+                android:layout_height="56dp"
+                android:background="@drawable/bg_control_button"
+                android:contentDescription="@string/content_desc_elbow_down"
+                android:padding="14dp"
+                android:src="@drawable/ic_arrow_down" />
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <!-- ===== Bottom-right: Gripper (above) + Base (below) ===== -->
+    <LinearLayout
+        android:id="@+id/clusterRight"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="20dp"
+        android:layout_marginBottom="20dp"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <!-- Gripper row -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="6dp"
+            android:letterSpacing="0.08"
+            android:text="@string/label_gripper"
+            android:textColor="@color/text_secondary"
+            android:textSize="10sp" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageButton
+                android:id="@+id/btnGripperClose"
+                android:layout_width="52dp"
+                android:layout_height="52dp"
+                android:background="@drawable/bg_control_button"
+                android:contentDescription="@string/content_desc_gripper_close"
+                android:padding="13dp"
+                android:src="@drawable/ic_arrow_left" />
+
+            <TextView
+                android:id="@+id/tvGripperValue"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:layout_marginEnd="10dp"
+                android:background="@drawable/bg_value_pill"
+                android:gravity="center"
+                android:text="45°"
+                android:textColor="@color/text_primary"
+                android:textSize="12sp" />
+
+            <ImageButton
+                android:id="@+id/btnGripperOpen"
+                android:layout_width="52dp"
+                android:layout_height="52dp"
+                android:background="@drawable/bg_control_button"
+                android:contentDescription="@string/content_desc_gripper_open"
+                android:padding="13dp"
+                android:src="@drawable/ic_arrow_right" />
+        </LinearLayout>
+
+        <!-- Base row -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:layout_marginBottom="6dp"
+            android:letterSpacing="0.08"
+            android:text="@string/label_base"
+            android:textColor="@color/text_secondary"
+            android:textSize="10sp" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageButton
+                android:id="@+id/btnBaseLeft"
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:background="@drawable/bg_control_button"
+                android:contentDescription="@string/content_desc_base_left"
+                android:padding="15dp"
+                android:src="@drawable/ic_arrow_left" />
+
+            <TextView
+                android:id="@+id/tvBaseValue"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:layout_marginEnd="10dp"
+                android:background="@drawable/bg_value_pill"
+                android:gravity="center"
+                android:text="90°"
+                android:textColor="@color/text_primary"
+                android:textSize="12sp" />
+
+            <ImageButton
+                android:id="@+id/btnBaseRight"
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:background="@drawable/bg_control_button"
+                android:contentDescription="@string/content_desc_base_right"
+                android:padding="15dp"
+                android:src="@drawable/ic_arrow_right" />
+        </LinearLayout>
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

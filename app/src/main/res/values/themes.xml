@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Theme.RobotArmController" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/accent_cyan</item>
+        <item name="colorPrimaryDark">@color/splash_bg_start</item>
+        <item name="colorAccent">@color/accent_orange</item>
+        <item name="colorSurface">@color/splash_bg_end</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="android:windowBackground">@color/splash_bg_start</item>
+        <item name="android:statusBarColor" tools:targetApi="l">@color/splash_bg_start</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="m">false</item>
+    </style>
+
+    <style name="Theme.RobotArmController.Splash" parent="Theme.RobotArmController">
+        <item name="android:windowFullscreen">false</item>
+        <item name="android:windowIsTranslucent">false</item>
+    </style>
+
+</resources>

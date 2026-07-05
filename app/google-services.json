@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "603494281935",
+    "project_id": "robot-arm-controller",
+    "storage_bucket": "robot-arm-controller.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:603494281935:android:adb706d2b714a59c1afdba",
+        "android_client_info": {
+          "package_name": "com.robotarmcontroller.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAV2xWlE6xwvNsCD9_D2sdHwZ67ZblvuhU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

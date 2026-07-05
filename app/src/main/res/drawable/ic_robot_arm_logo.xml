@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="160dp"
+    android:height="160dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Hexagon badge outline -->
+    <path
+        android:pathData="M54,6 L93,28 L93,80 L54,102 L15,80 L15,28 Z"
+        android:strokeColor="#4D00E5FF"
+        android:strokeWidth="2"
+        android:fillColor="#00000000" />
+
+    <!-- Inner hexagon accent -->
+    <path
+        android:pathData="M54,16 L84,33 L84,75 L54,92 L24,75 L24,33 Z"
+        android:strokeColor="#8000E5FF"
+        android:strokeWidth="1.2"
+        android:fillColor="#0F1A2E" />
+
+    <!-- Base plate -->
+    <path
+        android:pathData="M36,84 L72,84 L72,90 L36,90 Z"
+        android:fillColor="#00E5FF" />
+
+    <!-- Base pivot -->
+    <path
+        android:pathData="M54,84 m-7,0 a7,7 0,1,1 14,0 a7,7 0,1,1 -14,0"
+        android:fillColor="#00E5FF" />
+
+    <!-- Lower arm segment -->
+    <group
+        android:pivotX="54"
+        android:pivotY="84"
+        android:rotation="-28">
+        <path
+            android:pathData="M50,84 L58,84 L58,50 L50,50 Z"
+            android:fillColor="#33C7E8" />
+        <!-- Elbow joint -->
+        <path
+            android:pathData="M54,50 m-6,0 a6,6 0,1,1 12,0 a6,6 0,1,1 -12,0"
+            android:fillColor="#00E5FF" />
+
+        <!-- Upper arm segment -->
+        <group
+            android:pivotX="54"
+            android:pivotY="50"
+            android:rotation="42">
+            <path
+                android:pathData="M50.5,50 L57.5,50 L57.5,22 L50.5,22 Z"
+                android:fillColor="#66DFF5" />
+            <!-- Wrist joint -->
+            <path
+                android:pathData="M54,22 m-5,0 a5,5 0,1,1 10,0 a5,5 0,1,1 -10,0"
+                android:fillColor="#FF7A29" />
+
+            <!-- Gripper -->
+            <path
+                android:pathData="M54,22 L42,12 L45,9 L54,16 L63,9 L66,12 Z"
+                android:fillColor="#FF7A29" />
+        </group>
+    </group>
+
+</vector>

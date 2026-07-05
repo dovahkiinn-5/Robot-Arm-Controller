@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Robot Arm Controller</string>
+    <string name="splash_tagline">Bluetooth Robotic Arm Control</string>
+    <string name="splash_footer">from Alpha</string>
+    <string name="splash_version">v1.0</string>
+    <string name="permission_rationale">Izin Bluetooth diperlukan agar aplikasi dapat terhubung ke modul HC-05 pada lengan robot</string>
+    <string name="bt_not_supported">Perangkat ini tidak mendukung Bluetooth</string>
+
+    <!-- Navigation menu -->
+    <string name="nav_kontrol">Kontrol</string>
+    <string name="nav_terminal">Terminal</string>
+    <string name="nav_devices">Devices</string>
+    <string name="nav_header_subtitle">Bluetooth Robotic Arm</string>
+
+    <!-- Main screen -->
+    <string name="content_desc_menu">Buka menu</string>
+    <string name="content_desc_record_toggle">Buka panel record</string>
+    <string name="content_desc_record">Record</string>
+    <string name="content_desc_play">Play</string>
+    <string name="content_desc_stop">Stop</string>
+    <string name="content_desc_save">Simpan</string>
+    <string name="record_not_ready">Fitur record/play/simpan akan diaktifkan di tahap berikutnya</string>
+
+    <!-- Record bar -->
+    <string name="recording_started">Merekam gerakan…</string>
+    <string name="recording_stopped">Rekaman berhenti (%1$d frame)</string>
+    <string name="playback_started">Memutar rekaman…</string>
+    <string name="playback_finished">Selesai memutar rekaman</string>
+    <string name="playback_stopped">Pemutaran dihentikan</string>
+    <string name="no_frames_to_play">Belum ada rekaman untuk diputar</string>
+    <string name="no_frames_to_save">Belum ada rekaman untuk disimpan</string>
+    <string name="dialog_save_title">Simpan Rekaman</string>
+    <string name="dialog_save_hint">Nama rekaman (mis. Ambil Barang)</string>
+    <string name="dialog_save_positive">Simpan</string>
+    <string name="dialog_save_negative">Batal</string>
+    <string name="saving_to_firebase">Menyimpan ke Firebase…</string>
+    <string name="save_success">Tersimpan: %1$s</string>
+    <string name="save_failed">Gagal menyimpan: %1$s</string>
+
+    <!-- Placeholder fragments -->
+    <string name="placeholder_terminal">Layar Terminal\n(Bluetooth Serial Terminal)\nakan dibuat di tahap berikutnya</string>
+    <string name="placeholder_devices">Layar Devices\n(daftar perangkat Bluetooth tersimpan)\nakan dibuat di tahap berikutnya</string>
+
+    <!-- Kontrol screen -->
+    <string name="connected_to">Terhubung: %1$s</string>
+    <string name="connecting_to">Menghubungkan ke %1$s…</string>
+    <string name="not_connected">Tidak terhubung — ketuk untuk sambungkan</string>
+    <string name="no_paired_device">Belum ada perangkat berpasangan — buka menu Devices</string>
+    <string name="label_base">BASE</string>
+    <string name="label_shoulder">SHOULDER</string>
+    <string name="label_elbow">ELBOW</string>
+    <string name="label_gripper">GRIPPER</string>
+    <string name="content_desc_base_left">Putar base ke kiri</string>
+    <string name="content_desc_base_right">Putar base ke kanan</string>
+    <string name="content_desc_shoulder_up">Shoulder naik</string>
+    <string name="content_desc_shoulder_down">Shoulder turun</string>
+    <string name="content_desc_elbow_up">Elbow naik</string>
+    <string name="content_desc_elbow_down">Elbow turun</string>
+    <string name="content_desc_gripper_open">Buka gripper</string>
+    <string name="content_desc_gripper_close">Tutup gripper</string>
+
+    <!-- Terminal screen -->
+    <string name="hint_command_input">Ketik perintah…</string>
+    <string name="content_desc_send">Kirim</string>
+    <string name="content_desc_clear_log">Hapus log</string>
+    <string name="terminal_connected_info">— Terhubung ke %1$s —</string>
+    <string name="terminal_disconnected_info">— Terputus —</string>
+    <string name="terminal_send_failed">Belum terhubung, tidak bisa mengirim</string>
+
+    <!-- Devices screen -->
+    <string name="content_desc_refresh">Muat ulang daftar perangkat</string>
+    <string name="empty_no_devices">Belum ada perangkat Bluetooth yang berpasangan.\nPasangkan HC-05 lewat Pengaturan Bluetooth dulu.</string>
+    <string name="empty_no_permission">Aplikasi butuh izin Bluetooth untuk menampilkan daftar perangkat.</string>
+    <string name="btn_request_bt_permission">Izinkan Bluetooth</string>
+    <string name="btn_open_bt_settings">Kelola Perangkat Bluetooth</string>
+    <string name="chip_connected">TERHUBUNG</string>
+    <string name="chip_connecting">MENGHUBUNGKAN</string>
+    <string name="chip_tap_connect">SAMBUNG</string>
+    <string name="toast_already_connected">Sudah terhubung ke perangkat ini</string>
+
+    <!-- Load recordings dialog -->
+    <string name="content_desc_load_recordings">Muat rekaman tersimpan</string>
+    <string name="dialog_load_title">Rekaman Tersimpan</string>
+    <string name="empty_no_recordings">Belum ada rekaman tersimpan di Firebase</string>
+    <string name="load_recordings_failed">Gagal memuat daftar: %1$s</string>
+    <string name="loading_recording_frames">Memuat rekaman…</string>
+    <string name="load_recording_success">Rekaman \"%1$s\" siap diputar (%2$d frame)</string>
+    <string name="load_recording_failed">Gagal memuat rekaman: %1$s</string>
+    <string name="dialog_close">Tutup</string>
+
+    <!-- Kontrol step settings -->
+    <string name="content_desc_step_settings">Pengaturan besar langkah servo</string>
+    <string name="dialog_step_title">Besar Langkah Servo</string>
+    <string name="dialog_step_message">Berapa derajat tiap tap/hold tombol panah? (%1$d–%2$d)</string>
+    <string name="dialog_step_positive">Simpan</string>
+    <string name="dialog_step_invalid">Masukkan angka %1$d–%2$d</string>
+    <string name="dialog_step_saved">Besar langkah diset ke %1$d°</string>
+</resources>
